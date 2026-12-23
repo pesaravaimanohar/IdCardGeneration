@@ -213,5 +213,5 @@ legend { margin-bottom: 12px; }
     .results-bar .actions { margin-left: 0; }
 }
 @media (max-width: 385px) {
-    .bench .id-card-container, .viewer .id-card-container { zoom: .82; }
+    #singleCard, .viewer-card { zoom: .82; }
 }
