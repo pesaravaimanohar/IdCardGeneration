@@ -1,0 +1,137 @@
+/*
+ * The printed ID card. This is the college's approved layout: the rules below
+ * the first block are the originals and should not change when the site does.
+ */
+
+/* Keeps the site's own type and colours from leaking into the card. */
+.id-card-container {
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 16px;
+    font-stretch: normal;
+    font-weight: 400;
+    line-height: 1.5;
+    text-align: left;
+    color: #000;
+}
+
+/* Base ID card styles */
+.id-card-container {
+    width: 350px;
+    height: 600px;
+    border: 2px solid #007bff;
+    border-radius: 10px;
+    background-color: #f0f3e5;
+    padding: 20px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease-in-out;
+    background-clip: padding-box;
+}
+
+.id-card-header {
+    text-align: center;
+    background-color: #1e2fa2;
+    color: white;
+    padding: 10px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 900;
+}
+
+.logo-photo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 10px 0;
+    height: 100px; /* Explicit height for layout stability */
+}
+
+.logo, .photo, .sign {
+    object-fit: cover;
+}
+
+.logo {
+    width: 80px;
+    height: 80px;
+    flex-shrink: 0;
+}
+
+.photo {
+    width: 80px;
+    height: 100px;
+    border: 3px solid black;
+    flex-shrink: 0;
+}
+
+.blood-group {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: red;
+    width: 80px;
+    flex-shrink: 0;
+}
+
+.blood-group p {
+    margin: 0;
+}
+
+.blood-icon {
+    width: 20px;
+    height: 20px;
+    display: block;
+    margin-bottom: 4px;
+}
+
+.details .row {
+    display: grid;
+    grid-template-columns: 120px auto;
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+.details .value::before {
+    content: ":";
+    margin-right: 8px;
+    color: #1e2fa2;
+}
+
+.details .label {
+    font-weight: bold;
+    color: #2539ba;
+}
+
+.signatures {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.signature-block {
+    text-align: center;
+    font-size: 12px;
+}
+
+.sign {
+    width: 80px;
+    height: 40px;
+    border-bottom: 1px solid #000;
+    object-fit: contain;
+}
+
+.address {
+    font-size: 12px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border: 1px solid orange;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.validity {
+    text-align: center;
+    font-weight: bold;
+    color: red;
+    font-size: 13px;
+}
